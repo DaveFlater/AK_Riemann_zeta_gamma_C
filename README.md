@@ -99,10 +99,12 @@ DOI](https://doi.org/10.1016/j.cam.2022.114270)] and
 2003](http://numbers.computation.free.fr/Constants/Miscellaneous/zetaevaluations.pdf)]
 provides an introduction to previous algorithms for approximating zeta in
 regions where a Dirichlet series summation does not suffice (Euler–Maclaurin,
-Borwein, Riemann–Siegel, Odlyzko–Schönhage).  See also [[Borwein
-1995](https://www.cecm.sfu.ca/~pborwein/PAPERS/P155.pdf)] for Borwein
-Algorithms 2 and 3, which Gourdon and Sebah referred to as Proposition 1 and
-2 under the convergence of alternating series method.
+Borwein, Riemann–Siegel, Odlyzko–Schönhage).  See
+[[preprint](https://www.cecm.sfu.ca/~pborwein/PAPERS/P155.pdf) or pp. 29–34
+in
+[proceedings](https://archive.org/details/constructiveexpe0000unse_c6t5)]
+for Borwein's algorithms 2 and 3, which Gourdon and Sebah referred to as
+Proposition 1 and 2 under the convergence of alternating series method.
 
 ## Demo programs
 
